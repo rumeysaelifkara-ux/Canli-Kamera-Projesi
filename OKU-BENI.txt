@@ -1,0 +1,22 @@
+CANLI KAMERA ATÖLYESİ - öğrenci başlangıç klasörü
+
+Kurulum (bir kez):   python -m pip install -r gereksinimler.txt
+Çalıştırma:          terminali BU klasörde açın, sonra  python adim1_kamera.py
+Kontrol:             python kontrol.py     (TAMAM / HATA / BOŞ yazar)
+
+Yazacağınız dosyalar
+  adim1_kamera.py               kamera döngüsü
+  adim2_filtreler.py            filtreleri tuşlara bağlama
+  src/core/efektler.py          "YAZ" yazan 6 fonksiyon
+  src/core/benim_efektim.py     kendi efektiniz
+
+Hazır verilenler
+  adim3_hareket.py, adim4_pelerin.py, adim5_efektim.py   pencere döngüleri
+  src/gui/kaynak.py             kamerayı/videoyu kare kare veren kod
+  src/core/islemler.py          geçen haftanın filtreleri (aynen)
+
+Kameranız yoksa dosyanın başındaki satırı değiştirin:
+  KAYNAK = "ornek/oda.mp4"
+
+Kayıtlı fotoğraflar cekilenler klasörüne yazılır ve bilgisayardan çıkmaz.
+Başkasını çekmeden önce izin isteyin; ders bitince klasörü silin.
